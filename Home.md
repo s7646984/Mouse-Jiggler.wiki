@@ -17,7 +17,7 @@
 * x86/x64 Processor
 * Windows XP or greater
 
-<br>## Installation Instructions
+## Installation Instructions
 <br>Add '.exe' into your start folder, shortcut or double click on the binary file if you want a portable app.
 <br>
 Link to Binary: [MouseJiggler.exe](https://github.com/s7646984/Mouse-Jiggler/raw/master/Mouse%20Jiggler.exe)
