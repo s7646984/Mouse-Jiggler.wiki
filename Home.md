@@ -11,3 +11,13 @@
 
 ![Tray Option](https://raw.githubusercontent.com/s7646984/Mouse-Jiggler/master/mousejiggler_tray.png)
 <br>Tray Icon
+
+## Requirements
+* .Net 4 (or greater)
+* x86/x64 Processor
+* Windows XP or greater
+
+<br><br>## Installation Instructions
+Add '.exe' into your start folder, shortcut or double click on the binary file if you want a portable app.
+<br>
+Link to Binary: [MouseJiggler.exe](https://github.com/s7646984/Mouse-Jiggler/raw/master/Mouse%20Jiggler.exe)
