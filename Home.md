@@ -1,0 +1,13 @@
+Lightweight software version of the Digispark hardware mouse jiggler.
+
+Features
+-Simple Desktop GUI which can be minimised to tray
+-Automatically starts when opened either minimised or to its last position.
+-Jiggles 1px Left-->Down-->Right-->Up in a square randomly between 10-30 seconds
+-Cursor will remain in approximately the same location if left unattended, very hard to notice.
+
+![Mouse Jiggler Dashboard](https://raw.githubusercontent.com/s7646984/Mouse-Jiggler/master/mousejiggler_display.png)
+GUI
+
+![Tray Option](https://raw.githubusercontent.com/s7646984/Mouse-Jiggler/master/mousejiggler_tray.png)
+Tray Icon
