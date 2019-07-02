@@ -1,4 +1,4 @@
-Lightweight software version of the Digispark hardware mouse jiggler.
+# Lightweight software version of the Digispark hardware mouse jiggler.
 
 **Features**
 * Simple Desktop GUI which can be minimised to tray
